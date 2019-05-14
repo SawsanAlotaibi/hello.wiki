@@ -1,1 +1,0 @@
-to use  this app you have to get permition
